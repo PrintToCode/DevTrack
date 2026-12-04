@@ -1,4 +1,4 @@
-def registrar_tarea():
+def registrar_tarea(nombre,descripcion):
     tarea = {
         "nombre": nombre,
         "descripcion": descripcion,
